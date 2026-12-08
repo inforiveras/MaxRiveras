@@ -1,27 +1,27 @@
 {
-  "fecha": "2026-12-07",
-  "fechaDatos": "2026-12-07",
+  "fecha": "2026-12-08",
+  "fechaDatos": "2026-12-08",
   "via": "robot",
   "sello": "266785035a4b0082",
-  "filasCSV": 270,
+  "filasCSV": 271,
   "crudo": {
-    "subs": 29400,
-    "horasVida": 293456,
-    "vistasVida": 14321578,
-    "retMedia": 43.6,
+    "subs": 29600,
+    "horasVida": 297445,
+    "vistasVida": 14388160,
+    "retMedia": 43.7,
     "galeria": {
-      "oLVCoeNIoZo": 469152,
-      "lgw0YALVVXw": 269137,
-      "OwPOiXNTae8": 224789,
-      "-lEJP9nWkYE": 132983,
-      "_L_UY0lyheI": 125190,
-      "qOMXqhgcFO0": 120611,
-      "mbByYfAUvk8": 113806,
-      "Q-HPhKHSL5o": 106474,
-      "plh-0gphkVo": 105863,
-      "7Rw08XZnxPk": 105223,
-      "led1WgJTmIU": 95407,
-      "rXtlMw99UqU": 86571
+      "oLVCoeNIoZo": 470949,
+      "lgw0YALVVXw": 271672,
+      "OwPOiXNTae8": 225934,
+      "-lEJP9nWkYE": 133594,
+      "_L_UY0lyheI": 125554,
+      "qOMXqhgcFO0": 120762,
+      "mbByYfAUvk8": 114081,
+      "Q-HPhKHSL5o": 108216,
+      "plh-0gphkVo": 106894,
+      "7Rw08XZnxPk": 105355,
+      "led1WgJTmIU": 95717,
+      "rXtlMw99UqU": 87482
     },
     "pctHisp": 95.6,
     "top4": [
@@ -31,7 +31,7 @@
       "-lEJP9nWkYE"
     ],
     "records": [
-      "7Rw08XZnxPk",
+      "OwPOiXNTae8",
       "c1S8ZGM-0F8",
       "oEllHLO90GE"
     ]
