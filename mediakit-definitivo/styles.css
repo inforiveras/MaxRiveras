@@ -1654,6 +1654,44 @@ button {
     color: var(--color-text-muted);
 }
 
+/* --- 11 dic 2026: cada red enlaza a su perfil, para que la marca lo compruebe (como los destacados) --- */
+a.also-card--link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+a.also-card--link:hover {
+    transform: translateY(-2px);
+    border-color: var(--color-border-hover);
+}
+
+a.also-card--link:active {
+    transform: scale(0.985);
+}
+
+.also-card-handle {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--color-accent);
+}
+
+/* --- 11 dic 2026: México y España en número, debajo del porcentaje --- */
+.reach-abs {
+    margin: calc(var(--spacing-sm) * -0.5) 0 var(--spacing-sm);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+}
+
+.reach-abs strong {
+    color: var(--color-text-primary);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+
 /* --- Destacados: ahora enlazan al vídeo, para que la marca lo compruebe --- */
 a.video-card {
     display: block;

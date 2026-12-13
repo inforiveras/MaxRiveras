@@ -1,8 +1,8 @@
 {
   "fecha": "2026-12-13",
   "fechaDatos": "2026-12-13",
-  "via": "robot",
-  "sello": "e80395d855541465",
+  "via": "revision",
+  "sello": "dabb948db514cee5",
   "filasCSV": 275,
   "crudo": {
     "subs": 30700,
