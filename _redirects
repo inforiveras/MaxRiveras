@@ -2,3 +2,7 @@
 http://maxriveras.com/*      https://maxriveras.com/:splat 301!
 http://www.maxriveras.com/*  https://maxriveras.com/:splat 301!
 https://www.maxriveras.com/* https://maxriveras.com/:splat 301!
+
+# media kit con dirección limpia (13 dic 2026): /mediakit/ sirve la carpeta mediakit-definitivo,
+# que el robot de cifras sigue publicando igual. Los enlaces viejos a /mediakit-definitivo/ siguen funcionando.
+/mediakit/*  /mediakit-definitivo/:splat  200
