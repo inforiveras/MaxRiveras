@@ -1,8 +1,8 @@
 {
   "fecha": "2026-12-17",
   "fechaDatos": "2026-12-17",
-  "via": "robot",
-  "sello": "fb2429399800be89",
+  "via": "revision",
+  "sello": "5cc8948d7150cd83",
   "filasCSV": 278,
   "crudo": {
     "subs": 31400,
@@ -23,7 +23,7 @@
       "led1WgJTmIU": 99632,
       "fVS4s7ql64E": 95744
     },
-    "pctHisp": 95.5,
+    "pctHisp": 94.3,
     "top4": [
       "oLVCoeNIoZo",
       "lgw0YALVVXw",
